@@ -3,7 +3,7 @@
 # 🛡️ Hi, I'm Jean Piere Ipurre
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Cybersecurity+Ethical+Hacker;Blue+Team+%26+SOC+Operations;Threat+Hunter+%26+Read+Team&font=Fira+Code&center=true&width=600&height=50&color=0077B5&vCenter=true&pause=1000&size=22" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Cybersecurity+Ethical+Hacker;Blue+Team;Threat+Hunter+%26+Read+Team&font=Fira+Code&center=true&width=600&height=50&color=0077B5&vCenter=true&pause=1000&size=22" alt="Typing SVG" />
 </a>
 
 
